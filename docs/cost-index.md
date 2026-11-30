@@ -8,13 +8,13 @@ Every figure is a real scan of a fresh clone; each pack's commit SHA is recorded
 any row can be reproduced. Measured with skillmeter `0.1.0` against the default
 budget of **2,000 tokens** (1% of a 200,000-token window).
 
-Last regenerated: **2026-11-23**
+Last regenerated: **2026-11-30**
 
 | pack | commit | skills | listed | listing tokens | vs budget | go dark | body | resources |
 |---|---|--:|--:|--:|--:|--:|--:|--:|
 | [obra/superpowers](https://github.com/obra/superpowers) | `22f0b46` | 15 | 15 | **474** | 0.24x | 0 | 32,520 | 47,939 |
 | [anthropics/skills](https://github.com/anthropics/skills) | `e4bb5d9` | 20 | 20 | **2,047** | 1.02x | 1 | 68,656 | 461,740 |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `8c99fa3` | 26 | 26 | **2,121** | 1.06x | 1 | 78,119 | 15,295 |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `e997ac5` | 26 | 26 | **2,121** | 1.06x | 1 | 78,185 | 50,499 |
 | [managedcode/dotnet-skills](https://github.com/managedcode/dotnet-skills) | `6c69830` | 203 | 199 | **25,523** | 12.76x | 174 | 456,852 | 1,335,877 |
 
 ## All of them installed together
