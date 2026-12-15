@@ -8,26 +8,26 @@ Every figure is a real scan of a fresh clone; each pack's commit SHA is recorded
 any row can be reproduced. Measured with skillmeter `0.1.0` against the default
 budget of **2,000 tokens** (1% of a 200,000-token window).
 
-Last regenerated: **2026-11-30**
+Last regenerated: **2026-12-15**
 
 | pack | commit | skills | listed | listing tokens | vs budget | go dark | body | resources |
 |---|---|--:|--:|--:|--:|--:|--:|--:|
-| [obra/superpowers](https://github.com/obra/superpowers) | `22f0b46` | 15 | 15 | **474** | 0.24x | 0 | 32,520 | 47,939 |
-| [anthropics/skills](https://github.com/anthropics/skills) | `e4bb5d9` | 20 | 20 | **2,047** | 1.02x | 1 | 68,656 | 461,740 |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `e997ac5` | 26 | 26 | **2,121** | 1.06x | 1 | 78,185 | 50,499 |
-| [managedcode/dotnet-skills](https://github.com/managedcode/dotnet-skills) | `6c69830` | 203 | 199 | **25,523** | 12.76x | 174 | 456,852 | 1,335,877 |
+| [obra/superpowers](https://github.com/obra/superpowers) | `522986d` | 15 | 15 | **474** | 0.24x | 0 | 34,832 | 50,104 |
+| [anthropics/skills](https://github.com/anthropics/skills) | `c82f95b` | 20 | 20 | **2,047** | 1.02x | 1 | 71,203 | 592,562 |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `57d90c8` | 26 | 26 | **2,148** | 1.07x | 1 | 78,686 | 54,675 |
+| [managedcode/dotnet-skills](https://github.com/managedcode/dotnet-skills) | `4858273` | 204 | 200 | **25,845** | 12.92x | 175 | 468,302 | 1,346,629 |
 
 ## All of them installed together
 
 | | |
 |---|--:|
-| skills found | 264 |
-| entering the listing | 260 |
-| **listing metadata** | **30,165 tokens** |
+| skills found | 265 |
+| entering the listing | 261 |
+| **listing metadata** | **30,514 tokens** |
 | budget | 2,000 tokens |
-| over budget by | 28,165 tokens (15.08x) |
-| keep their description | 45 |
-| **go dark** | **215** |
+| over budget by | 28,514 tokens (15.26x) |
+| keep their description | 44 |
+| **go dark** | **217** |
 
 A skill that goes dark keeps its name in the listing but loses its description, so
 the agent sees a name it cannot route to.
